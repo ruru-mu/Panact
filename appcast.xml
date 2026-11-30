@@ -3,6 +3,34 @@
     <channel>
         <title>Panact</title>
         <item>
+            <title>0.9.6</title>
+            <pubDate>Mon, 30 Nov 2026 13:08:34 +0900</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Panact 0.9.6
+
+## 新機能
+
+- **Codex の状況を画面端に表示**：作業中、許可待ち、完了などが分かります。「設定」→「権限と連携」→「アプリとの連携」で「フックを追加」を押し、Codex でフックを許可すると使えます。
+- **更新完了のお知らせ**：アップデートが終わると、画面端でお知らせします。
+
+## 改善
+
+- 通知のボタンを、パネルを開かずに押せるようになりました。
+- リンクのアイコンに、Chrome に保存済みの画像を使うようになりました。Chrome の Panact Connector のメニューで許可すると表示されます。
+- 音楽プレイヤーの名前とアイコンを見直しました。
+
+## 修正
+
+- ほかのデスクトップで、画面端のパネルが表示されないことがある問題を修正しました。
+- YouTube Music のアルバム画像が表示されないことがある問題を修正しました。
+
+初めてインストールする場合は、[初回の開き方](https://github.com/ruru-mu/Panact#初回の開き方)をご覧ください。
+]]></description>
+            <enclosure url="https://github.com/ruru-mu/Panact/releases/download/v0.9.6/Panact-0.9.6.zip" length="12545466" type="application/octet-stream" sparkle:edSignature="w2XciDpHDKtArECs+Jim7urBiHL8jG5CuLByFIA5axrZkRTrDVkgLlxe6YwRJTXhw2DZMId51me7XxqLmpRJBw=="/>
+        </item>
+        <item>
             <title>0.9.5</title>
             <pubDate>Mon, 30 Nov 2026 09:25:00 +0900</pubDate>
             <sparkle:version>11</sparkle:version>
