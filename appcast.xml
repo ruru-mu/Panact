@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Panact</title>
+        <item>
+            <title>0.9.4</title>
+            <pubDate>Mon, 30 Nov 2026 09:14:37 +0900</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Panact 0.9.4
+
+最初のテスト公開版です。
+
+- 新しいバージョンを確認し、Panact の中から更新できるようになりました。
+- 自動の確認は 1 日に 1 回です。「設定」→「一般」でオフにできます。自動ではインストールしません。
+- 更新の前に、再起動で消えるシェルフの中身があるときは確認します。
+
+初めて開くときは、[README の「初回の開き方」](https://github.com/ruru-mu/Panact#初回の開き方)をご覧ください。
+
+動作を確認したのは、Apple シリコンの Mac（macOS 27.2）1 台だけです。ほかの Mac（Intel を含む）では、まだ確認していません。
+]]></description>
+            <enclosure url="https://github.com/ruru-mu/Panact/releases/download/v0.9.4/Panact-0.9.4.zip" length="12488125" type="application/octet-stream" sparkle:edSignature="g8q7P4CqxPL2xP3dknnwJwMkRQsA5V7YXVwUfPvNRrJI1YMqw0B6hOqJL2nnPSkXlbvphu8neVG4lZTUkBKKBA=="/>
+        </item>
+    </channel>
+</rss>
