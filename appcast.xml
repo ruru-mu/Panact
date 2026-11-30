@@ -3,6 +3,22 @@
     <channel>
         <title>Panact</title>
         <item>
+            <title>0.9.5</title>
+            <pubDate>Mon, 30 Nov 2026 09:25:00 +0900</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Panact 0.9.5
+
+0.9.4 から、Panact の中で更新できるか確認するためのテスト版です。機能の変更はありません。
+
+初めて開くときは、[README の「初回の開き方」](https://github.com/ruru-mu/Panact#初回の開き方)をご覧ください。
+
+ほかの Mac（Intel を含む）では、まだ確認していません。
+]]></description>
+            <enclosure url="https://github.com/ruru-mu/Panact/releases/download/v0.9.5/Panact-0.9.5.zip" length="12488157" type="application/octet-stream" sparkle:edSignature="fAUhfuzohO4h24gZx0lzF4uXt+xMVoPZowlg26zTeU60Z2bHC41Vq7uuivNYeVGe+IuN7cJZ6w2PJ5JVuhITCQ=="/>
+        </item>
+        <item>
             <title>0.9.4</title>
             <pubDate>Mon, 30 Nov 2026 09:14:37 +0900</pubDate>
             <sparkle:version>10</sparkle:version>
