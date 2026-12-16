@@ -3,6 +3,35 @@
     <channel>
         <title>Panact</title>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 16 Dec 2026 11:13:55 +0900</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Panact 1.0.0
+
+## 改善
+
+- **許可を求めるカードで、隠れている部分が分かるように** — AI エージェントが許可を求めるとき、複数行のコマンドは「Bash（全 4 行）」のように行数を出し、長いコマンドは末尾に「…」を付けるようにしました。ファイルの操作では、ファイル名に加えて入っているフォルダー名も表示します。
+- **ロック画面のカードを隠せるように** — ロック画面に出る再生中の曲のカードに、右上の × を付けました。押すと、そのロック中はカードを隠せます（次にロックしたときはまた表示されます）。
+
+## 修正
+
+- **AI エージェントが失敗で止まっても「作業中」のままになる問題を修正** — Claude Code が API のエラーなどで途中で止まったとき、画面端に「止まりました」と表示するようにしました。これまでは「作業中」のまま光り続けていました。
+- **会議の直前のお知らせが出ないことがある問題を修正** — 終日の予定（祝日・誕生日など）や進行中の長い予定が多い日に、そのあとの会議の 3 分前のお知らせと、カプセルの「次の予定」が出ないことがある問題を修正しました。
+- **エージェントへ渡したファイルが、別のタブに貼られることがある問題を修正** — シェルフからエージェントへファイルを渡すとき、Terminal や iTerm で目的のタブを選べないと、前にある別のタブに貼り付けていました。今後は貼り付けずにお知らせを出し、ファイルのパスをクリップボードに入れます。
+- **縦向きの写真が横倒しになる問題を修正** — 画像の加工（切り抜き・軽量化・PNG）で、iPhone などで縦に撮った写真が横向きで書き出される問題を修正しました。
+- **起動中のサーバーの一覧から、開発サーバーが消えることがある問題を修正** — 場所や名前に「research」「knowledge」などの語を含むサーバーが、一覧に出ないことがある問題を修正しました。
+- **macOS の更新後に、Chrome 拡張機能が赤く表示される問題を修正** — macOS を更新したあと、拡張機能のフォルダーに問題がないのに「登録した拡張機能フォルダを確認できません」と赤く表示されることがある問題を修正しました。
+
+## 0.9.8 から更新する方へ
+
+- **ロック画面への曲の表示は、初期設定でオフになりました。** 0.9.8 でこの設定を変えていない場合、更新するとロック画面には表示されなくなります。使いたい場合は「設定」→「音楽とオーディオ」→「音楽パネル」の「ロック画面にも出す」をオンにしてください。自分でオンにしていた場合は、オンのまま変わりません。
+- **Claude Code と連携している方は、フックの更新をお願いします。** 「設定」→「アプリとの連携」の Claude Code に「フック更新可」と表示されます。「フックを更新」を押すと、途中で止まったときのお知らせが届くようになります。
+]]></description>
+            <enclosure url="https://github.com/ruru-mu/Panact/releases/download/v1.0.0/Panact-1.0.0.zip" length="15855720" type="application/octet-stream" sparkle:edSignature="pDCdwxjULrKJaOflUa9c3M0AmgEZbNJ7NWhTsXzuZ2VSxyURfTPCZMzMzvtFkxVVX88y4GeiYgJsJCh20uueAQ=="/>
+        </item>
+        <item>
             <title>0.9.8</title>
             <pubDate>Tue, 15 Dec 2026 10:50:48 +0900</pubDate>
             <sparkle:version>14</sparkle:version>
